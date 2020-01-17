@@ -1,0 +1,28 @@
+
+This document describes the steps to creating a release.
+
+1. Update doc/whats_new.md and set the date
+
+2. Bump copyright year in source code if necessary
+
+```
+#update 2018 as appropriate.
+find modules/ src -type f | grep "\.java$" | xargs perl -pi -e 's/The Original Code is Copyright \(C\) (\d+)-\d+/The Original Code is Copyright \(C\) $1-2018/'
+```
+
+2. 
+
+```
+#set the version number
+mvn versions:set -DnewVersion=5.0
+mvn versions:commit
+#bump year in pom.xml if appropriate
+
+mvn clean
+
+#prepare the tarballs
+mvn -U -P prepare-release package
+
+#deploy the jar files
+mvn -Dgpg.skip=false -P release -U -DskipTests clean deploy 
+```
