@@ -17,3 +17,5 @@ mvn test -pl org.terrier:terrier-tests -Dtest=TestSimpleFileCollection
 ```
 
 The test name does not need to be fully qualified.
+
+`mvn test` may require `mvn install` first. 
