@@ -16,6 +16,11 @@ It is possible to run a single unit test
 mvn test -pl org.terrier:terrier-tests -Dtest=TestSimpleFileCollection
 ```
 
-The test name does not need to be fully qualified.
+The test name does not need to be fully qualified. 
 
 `mvn test` may require `mvn install` first. 
+
+This appears to work better without needing `mvn install`
+```
+mvn test -DfailIfNoTests=false  -Dtest=TestSimpleFileCollection
+```
