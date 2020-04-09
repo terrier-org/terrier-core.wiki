@@ -21,8 +21,8 @@ mvn versions:commit
 mvn clean
 
 #prepare the tarballs
-mvn -U -P prepare-release package
+mvn -U -P -Dmaven.javadoc.skip=false prepare-release package
 
 #deploy the jar files
-mvn -Dgpg.skip=false -P release -U -DskipTests clean deploy 
+mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests clean deploy 
 ```
