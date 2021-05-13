@@ -5,17 +5,21 @@ This document describes the steps to creating a release.
 
 2. Bump copyright year in source code if necessary
 
-```
+```bash
 #update 2018 as appropriate.
 find modules/ src -type f | grep "\.java$" | xargs perl -pi -e 's/The Original Code is Copyright \(C\) (\d+)-\d+/The Original Code is Copyright \(C\) $1-2018/'
 ```
 
 2. 
 
-```
+```bash
 #set the version number
 mvn versions:set -DnewVersion=5.0
 mvn versions:commit
+
+#this means that the parent references get updated too
+mvn -N versions:update-child-modules
+
 #bump year in pom.xml if appropriate
 
 mvn clean
