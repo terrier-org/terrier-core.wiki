@@ -1,3 +1,7 @@
+Testing
+
+1. Check that changes work with older PyTerrier versions.
+
 
 This document describes the steps to creating a release.
 
