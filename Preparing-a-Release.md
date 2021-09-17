@@ -31,6 +31,9 @@ mvn clean
 #prepare the tarballs
 mvn -U -Dmaven.javadoc.skip=false -P prepare-release package
 
+#on Mac
+export GPG_TTY=$(tty)
+
 #deploy the jar files
 mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests clean deploy 
 ```
