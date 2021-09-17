@@ -29,7 +29,7 @@ mvn -N versions:update-child-modules
 mvn clean
 
 #prepare the tarballs
-mvn -U -P -Dmaven.javadoc.skip=false prepare-release package
+mvn -U -P -Dmaven.javadoc.skip=false -P prepare-release package
 
 #deploy the jar files
 mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests clean deploy 
