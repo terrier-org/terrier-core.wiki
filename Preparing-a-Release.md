@@ -35,5 +35,5 @@ mvn -U -Dmaven.javadoc.skip=false -P prepare-release package
 export GPG_TTY=$(tty)
 
 #deploy the jar files
-mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests clean deploy 
+mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests clean package deploy 
 ```
