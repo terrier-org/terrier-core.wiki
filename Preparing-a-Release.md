@@ -40,3 +40,5 @@ export GPG_TTY=$(tty)
 #deploy the jar files
 mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests clean package deploy 
 ```
+
+Afterwards, head to https://oss.sonatype.org/#stagingRepositories
