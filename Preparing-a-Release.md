@@ -31,6 +31,9 @@ mvn clean
 #prepare the tarballs
 mvn -U -Dmaven.javadoc.skip=false -P prepare-release package
 
+# upload to crete
+scp modules/assemblies/target/terrier-project-5.7-*.{tar.gz,zip} sibu:/local/www.res/projects/terrier/download/files/
+
 #on Mac
 export GPG_TTY=$(tty)
 
