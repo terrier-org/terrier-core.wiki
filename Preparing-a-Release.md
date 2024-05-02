@@ -14,7 +14,10 @@ This document describes the steps to creating a release.
 find modules/ src -type f | grep "\.java$" | xargs perl -pi -e 's/The Original Code is Copyright \(C\) (\d+)-\d+/The Original Code is Copyright \(C\) $1-2018/'
 ```
 
-2. 
+2.
+Set year in pom.xml
+
+3. 
 
 ```bash
 #set the version number
