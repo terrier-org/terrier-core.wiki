@@ -44,4 +44,11 @@ export GPG_TTY=$(tty)
 mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests clean package deploy 
 ```
 
-Afterwards, head to https://oss.sonatype.org/#stagingRepositories
+4. 
+next head to https://oss.sonatype.org/#stagingRepositories
+
+5. 
+Watch for sync to
+https://repo1.maven.org/maven2/org/terrier/terrier-core/
+
+6. Tag the release on Github
