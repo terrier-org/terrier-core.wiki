@@ -49,6 +49,13 @@ mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests deploy
 4. 
 next head to https://oss.sonatype.org/#stagingRepositories
 
+Check that you can see the relevant jar files with the correct version number. If not Drop
+If all looks good click Close.
+
+You can follow progress using the Activity tab at the bottom. It takes about 3 minute to validate typically.
+
+if all proceeds OK, press Promote.
+
 5. 
 Watch for sync to
 https://repo1.maven.org/maven2/org/terrier/terrier-core/
