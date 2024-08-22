@@ -41,7 +41,9 @@ scp modules/assemblies/target/terrier-project-5.7-*.{tar.gz,zip} sibu:/local/www
 export GPG_TTY=$(tty)
 
 #deploy the jar files
-mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests clean package deploy 
+mvn clean
+#errors about logging and classifiers means you are running package twice.
+mvn -Dgpg.skip=false -Dmaven.javadoc.skip=false -P release -U -DskipTests deploy 
 ```
 
 4. 
