@@ -54,7 +54,7 @@ If all looks good click Close.
 
 You can follow progress using the Activity tab at the bottom. It takes about 3 minute to validate typically.
 
-if all proceeds OK, press Promote.
+if all proceeds OK, press Release.
 
 5. 
 Watch for sync to
